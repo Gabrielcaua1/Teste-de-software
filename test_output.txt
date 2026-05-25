@@ -1,0 +1,330 @@
+
+> test
+> jest --verbose --maxWorkers=1
+
+  console.error
+    {
+      error: {
+        message: 'Invalid API Key',
+        type: 'invalid_request_error',
+        code: 'invalid_api_key'
+      }
+    }
+
+    [0m [90m 100 |[39m     res[33m.[39mjson({ reply[33m,[39m sessionId[33m:[39m id })[33m;[39m
+     [90m 101 |[39m   } [36mcatch[39m (err) {
+    [31m[1m>[22m[39m[90m 102 |[39m     console[33m.[39merror(err[33m.[39mresponse[33m?[39m[33m.[39mdata [33m||[39m err[33m.[39mmessage)[33m;[39m
+     [90m     |[39m             [31m[1m^[22m[39m
+     [90m 103 |[39m     res[33m.[39mstatus([35m500[39m)[33m.[39mjson({ error[33m:[39m [32m'Erro no agente'[39m })[33m;[39m
+     [90m 104 |[39m   }
+     [90m 105 |[39m })[33m;[39m[0m
+
+      at error (index.js:102:13)
+
+  console.error
+    {
+      error: {
+        message: 'Invalid API Key',
+        type: 'invalid_request_error',
+        code: 'invalid_api_key'
+      }
+    }
+
+    [0m [90m 100 |[39m     res[33m.[39mjson({ reply[33m,[39m sessionId[33m:[39m id })[33m;[39m
+     [90m 101 |[39m   } [36mcatch[39m (err) {
+    [31m[1m>[22m[39m[90m 102 |[39m     console[33m.[39merror(err[33m.[39mresponse[33m?[39m[33m.[39mdata [33m||[39m err[33m.[39mmessage)[33m;[39m
+     [90m     |[39m             [31m[1m^[22m[39m
+     [90m 103 |[39m     res[33m.[39mstatus([35m500[39m)[33m.[39mjson({ error[33m:[39m [32m'Erro no agente'[39m })[33m;[39m
+     [90m 104 |[39m   }
+     [90m 105 |[39m })[33m;[39m[0m
+
+      at error (index.js:102:13)
+
+  console.error
+    {
+      error: {
+        message: 'Invalid API Key',
+        type: 'invalid_request_error',
+        code: 'invalid_api_key'
+      }
+    }
+
+    [0m [90m 100 |[39m     res[33m.[39mjson({ reply[33m,[39m sessionId[33m:[39m id })[33m;[39m
+     [90m 101 |[39m   } [36mcatch[39m (err) {
+    [31m[1m>[22m[39m[90m 102 |[39m     console[33m.[39merror(err[33m.[39mresponse[33m?[39m[33m.[39mdata [33m||[39m err[33m.[39mmessage)[33m;[39m
+     [90m     |[39m             [31m[1m^[22m[39m
+     [90m 103 |[39m     res[33m.[39mstatus([35m500[39m)[33m.[39mjson({ error[33m:[39m [32m'Erro no agente'[39m })[33m;[39m
+     [90m 104 |[39m   }
+     [90m 105 |[39m })[33m;[39m[0m
+
+      at error (index.js:102:13)
+
+node.exe : FAIL tests/agent.test.js
+No linha:1 caractere:1
++ & "C:\Program Files\nodejs/node.exe" "C:\Program Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (FAIL tests/agent.test.js:String)  
+   [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  Testes unit??rios das tools do agente
+    ??? TU-001: calculate deve somar 2 + 2 e retornar 4 (2 ms)
+    ??? TU-002: calculate deve multiplicar 5 * 3 e retornar 15
+    ??? TU-003: calculate deve retornar erro para express??o inv??lida
+    ??? TU-004: getTime deve retornar uma string com data e hora (20 ms)
+  Testes da rota /chat
+    ?? TF-001: POST /chat deve responder com JSON contendo reply e sessionId 
+(342 ms)
+    ?? TF-002: POST /chat deve manter a mesma sess??o quando sessionId ?? 
+enviado (167 ms)
+
+  ??? Testes da rota /chat ??? TF-001: POST /chat deve responder com JSON 
+contendo reply e sessionId
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 200
+    Received: 500
+
+    [0m [90m 37 |[39m       })[33m;[39m
+     [90m 38 |[39m
+    [31m[1m>[22m[39m[90m 39 |[39m     
+expect(resposta[33m.[39mstatusCode)[33m.[39mtoBe([35m200[39m)[33m;[39m
+     [90m    |[39m                                 [31m[1m^[22m[39m
+     [90m 40 |[39m     expect(resposta[33m.[39mbody)[33m.[39mtoHaveProper
+ty([32m"reply"[39m)[33m;[39m
+     [90m 41 |[39m     expect(resposta[33m.[39mbody)[33m.[39mtoHaveProper
+ty([32m"sessionId"[39m)[33m;[39m
+     [90m 42 |[39m   })[33m;[39m[0m
+
+      at Object.toBe (tests/agent.test.js:39:33)
+
+  ??? Testes da rota /chat ??? TF-002: POST /chat deve manter a mesma sess??o 
+quando sessionId ?? enviado
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 200
+    Received: 500
+
+    [0m [90m 58 |[39m       })[33m;[39m
+     [90m 59 |[39m
+    [31m[1m>[22m[39m[90m 60 |[39m     expect(segundaResposta[33m.[39mst
+atusCode)[33m.[39mtoBe([35m200[39m)[33m;[39m
+     [90m    |[39m                                        
+[31m[1m^[22m[39m
+     [90m 61 |[39m     expect(segundaResposta[33m.[39mbody)[33m.[39mtoHav
+eProperty([32m"reply"[39m)[33m;[39m
+     [90m 62 |[39m     expect(segundaResposta[33m.[39mbody[33m.[39msessio
+nId)[33m.[39mtoBe(sessionId)[33m;[39m
+     [90m 63 |[39m   })[33m;[39m[0m
+
+      at Object.toBe (tests/agent.test.js:60:40)
+
+{"level":"info","message":"Servidor iniciado","timestamp":"2026-05-25T20:54:39.022Z"}
+PASS tests/nonfunctional.test.js
+  Testes N??o Funcionais - Qualidade do Sistema
+    TNF-001: Desempenho - Tempo de Resposta
+      ??? GET /alunos deve responder em menos de 500ms (10 ms)
+      ??? POST /alunos deve responder em menos de 500ms (10 ms)
+      ??? GET /alunos/:id deve responder em menos de 500ms (3 ms)
+      ??? 100 requisi????es GET devem ter tempo m??dio aceit??vel (228 ms)
+    TNF-002: Usabilidade - Mensagens de Erro Claras
+      ??? erro de valida????o deve ter mensagem compreens??vel (3 ms)
+      ??? erro 404 deve ter mensagem compreens??vel (3 ms)
+      ??? resposta de sucesso deve incluir dados completos (3 ms)
+    TNF-003: Seguran??a - Valida????o de Entrada
+      ??? deve rejeitar nome vazio (5 ms)
+      ??? deve rejeitar nome com menos de 3 caracteres (3 ms)
+      ??? deve rejeitar nome com apenas espa??os (2 ms)
+      ??? deve validar que ID ?? n??mero (2 ms)
+      ??? deve aceitar nomes com caracteres especiais v??lidos (2 ms)
+    TNF-004: Confiabilidade - Integridade de Dados
+      ??? dados cadastrados n??o devem ser perdidos (11 ms)
+      ??? lista de alunos deve ser consistente (4 ms)
+      ??? ID de aluno deve ser ??nico (6 ms)
+    TNF-005: Compatibilidade - Formato de Dados
+      ??? resposta deve ser JSON v??lido (3 ms)
+      ??? POST deve aceitar JSON (3 ms)
+      ??? resposta deve ter estrutura consistente (3 ms)
+    TNF-006: Acessibilidade - Dados Sem Depend??ncias
+      ??? GET /alunos deve funcionar sem autentica????o (3 ms)
+      ??? POST deve funcionar sem autentica????o (4 ms)
+      ??? respostas devem ser claras em portugu??s (3 ms)
+    TNF-007: Robustez - Tratamento de Exce????es
+      ??? deve lidar com nota faltante graciosamente (7 ms)
+      ??? deve lidar com turma faltante graciosamente (4 ms)
+      ??? deve retornar objeto ao inv??s de string em erro (3 ms)
+    TNF-008: Responsividade - Escalabilidade
+      ??? deve lidar com m??ltiplas requisi????es simult??neas (16 ms)
+      ??? deve lidar com m??ltiplos cadastros r??pidos (9 ms)
+    TNF-009: Organiza????o Visual - Estrutura da Resposta
+      ??? lista deve ter alunos organizados consistentemente (5 ms)
+      ??? resposta de cadastro deve retornar todos os dados (4 ms)
+    TNF-010: Conforto do Usu??rio - Feedback Claro
+      ??? cadastro bem-sucedido deve retornar os dados cadastrados (3 ms)
+      ??? erro deve indicar claramente qual campo est?? inv??lido (2 ms)
+      ??? lista vazia deve retornar array vazio (nunca null) (3 ms)
+
+{"level":"info","message":"Servidor iniciado","timestamp":"2026-05-25T20:54:39.539Z"}
+PASS tests/acceptance.test.js
+  Testes de Aceita????o - Requisitos do Sistema
+    TA-001: Requisito - Cadastro de Aluno
+      ??? o sistema deve permitir cadastrar um aluno com nome, turma e nota 
+(12 ms)
+    TA-002: Requisito - Valida????o de Entrada
+      ??? o sistema deve rejeitar dados inv??lidos com mensagem clara (4 ms)
+    TA-003: Requisito - Listagem de Alunos
+      ??? o sistema deve exibir todos os alunos cadastrados (3 ms)
+    TA-004: Requisito - Busca de Aluno
+      ??? o sistema deve encontrar um aluno pelo ID (3 ms)
+    TA-005: Requisito - Tratamento de Erro
+      ??? o sistema deve retornar erro apropriado para busca inexistente (3 ms)
+    TA-006: Requisito - Funcionalidade Principal Completa
+      ??? o objetivo principal do projeto ?? atendido (9 ms)
+    TA-007: Requisito - Funcionalidades Principais Completas
+      ??? as funcionalidades principais est??o implementadas (9 ms)
+    TA-008: Requisito - Usabilidade
+      ??? o usu??rio consegue utilizar o sistema sem dificuldades graves (11 
+ms)
+    TA-009: Requisito - Fluxo Principal Funciona Completo
+      ??? o fluxo principal do sistema funciona do in??cio ao fim (14 ms)
+    TA-010: Requisito - Sistema Aceit??vel para Apresenta????o
+      ??? o sistema est?? aceit??vel para apresenta????o aos usu??rios (11 ms)
+    TA-011: Requisito - Resposta R??pida
+      ??? o sistema deve responder em tempo aceit??vel (8 ms)
+    TA-012: Requisito - Sem Perda de Dados
+      ??? o sistema n??o deve perder dados ap??s cadastro (6 ms)
+    TA-013: Requisito - Dados Consistentes
+      ??? os dados devem ser consistentes entre opera????es (8 ms)
+    TA-014: Requisito - Tratamento de Casos Extremos
+      ??? o sistema deve lidar com casos extremos adequadamente (6 ms)
+
+{"level":"info","message":"Servidor iniciado","timestamp":"2026-05-25T20:54:39.797Z"}
+PASS tests/functional.test.js
+  Testes Funcionais - Valida????o de Funcionalidades
+    TF-001: Listagem de Alunos
+      ??? deve listar alunos cadastrados (4 ms)
+      ??? deve retornar lista n??o vazia (4 ms)
+      ??? deve retornar dados com todos os campos (3 ms)
+      ??? deve retornar Content-Type JSON (3 ms)
+    TF-002: Valida????o de Cadastro com Nome Inv??lido
+      ??? deve bloquear cadastro com nome muito curto (6 ms)
+      ??? deve bloquear cadastro com nome vazio (6 ms)
+      ??? deve bloquear cadastro com nome apenas espa??os (3 ms)
+      ??? deve aceitar nome com exatamente 3 caracteres (3 ms)
+    TF-003: Busca de Aluno por ID
+      ??? deve buscar aluno pelo ID (2 ms)
+      ??? deve retornar aluno com estrutura correta (3 ms)
+    TF-004: Tratamento de ID Inv??lido
+      ??? deve retornar erro 404 para ID inexistente (3 ms)
+      ??? deve retornar erro para ID negativo (3 ms)
+      ??? deve retornar erro para ID string inv??lida (2 ms)
+    TF-005: Cadastro V??lido de Aluno
+      ??? deve cadastrar aluno com dados v??lidos (3 ms)
+      ??? deve retornar ID do aluno cadastrado (3 ms)
+      ??? deve permitir cadastro com caracteres especiais (2 ms)
+    TF-006: Valida????o de Campos Necess??rios
+      ??? deve rejeitar POST sem nome (5 ms)
+      ??? deve rejeitar POST com nome undefined (2 ms)
+    TF-007: Cen??rios de Sucesso Completos
+      ??? deve executar fluxo completo: cadastro > listagem > busca (5 ms)
+    TF-008: Respostas HTTP Corretas
+      ??? deve retornar Content-Type correto em POST (3 ms)
+      ??? deve incluir dados retornados em POST (4 ms)
+    TF-009: Testes com M??ltiplas Inser????es
+      ??? deve permitir m??ltiplos cadastros em sequ??ncia (10 ms)
+    TF-010: Testes de Requisi????es HTTP
+      ??? deve aceitar m??todo GET em /alunos (2 ms)
+      ??? deve aceitar m??todo GET em /alunos/:id (3 ms)
+      ??? deve aceitar m??todo POST em /alunos (4 ms)
+
+{"level":"info","message":"Servidor iniciado","timestamp":"2026-05-25T20:54:40.031Z"}
+PASS tests/e2e.test.js
+  Testes End-to-End - Fluxos Completos do Sistema
+    E2E-001: Fluxo Completo de Cadastro e Listagem
+      ??? usu??rio deve conseguir cadastrar e listar aluno (14 ms)
+    E2E-002: Fluxo Completo com Busca e Valida????o
+      ??? usu??rio deve cadastrar, listar, buscar e validar aluno (8 ms)
+    E2E-003: Fluxo com Valida????o e Tratamento de Erro
+      ??? sistema deve validar entrada e tratar erros apropriadamente (13 ms)
+    E2E-004: Fluxo Completo com M??ltiplas Opera????es
+      ??? usu??rio deve executar m??ltiplas opera????es sequencialmente (16 ms)
+    E2E-005: Fluxo de Valida????o Rigorosa
+      ??? sistema deve validar todos os campos adequadamente (12 ms)
+    E2E-006: Fluxo Realista de Usu??rio
+      ??? usu??rio novo usa o sistema: acesso > cadastro > listagem (8 ms)
+    E2E-007: Teste de Recupera????o de Erro
+      ??? sistema deve permitir nova tentativa ap??s erro (8 ms)
+    E2E-008: Teste de Integridade de Dados
+      ??? dados devem ser consistentes ao longo do fluxo (6 ms)
+
+{"level":"info","message":"Servidor iniciado","timestamp":"2026-05-25T20:54:40.258Z"}
+PASS tests/integration.test.js
+  Testes de Integra????o - Front-end + Back-end + MySQL
+    TI-001: Integra????o Rota POST /alunos com Armazenamento
+      ??? deve integrar cadastro com listagem (21 ms)
+    TI-002: Integra????o GET /alunos com Banco de Dados
+      ??? deve retornar lista de alunos do banco (3 ms)
+    TI-003: Integra????o Valida????o com Rejei????o
+      ??? deve integrar valida????o e rejeitar dados inv??lidos (3 ms)
+    TI-004: Integra????o GET /alunos/:id com Banco
+      ??? deve buscar aluno espec??fico por ID (6 ms)
+    TI-005: Integra????o Erro 404 em ID Inv??lido
+      ??? deve retornar 404 quando aluno n??o existe (2 ms)
+    TI-006: Fluxo Completo de Opera????es
+      ??? deve executar sequ??ncia completa: POST > GET > GET:id (5 ms)
+    TI-007: Valida????o de Tipos de Dados
+      ??? deve aceitar nota como n??mero (4 ms)
+      ??? deve aceitar turma como string (3 ms)
+    TI-008: Teste de Status HTTP Correto
+      ??? POST deve retornar 201 Created (3 ms)
+      ??? GET deve retornar 200 OK (2 ms)
+      ??? GET inv??lido deve retornar 404 Not Found (2 ms)
+      ??? POST inv??lido deve retornar 400 Bad Request (2 ms)
+
+PASS tests/unit.test.js
+  Testes Unit??rios - Fun????es Isoladas
+    TU-001: Fun????o de Soma
+      ??? deve somar dois n??meros positivos corretamente (1 ms)
+      ??? deve somar n??meros negativos corretamente
+      ??? deve somar zero (1 ms)
+      ??? deve somar decimais
+    TU-002: Fun????o de C??lculo de M??dia
+      ??? deve calcular a m??dia de duas notas corretamente (1 ms)
+      ??? deve calcular m??dia de 10 e 0
+      ??? deve calcular m??dia de notas iguais
+      ??? deve calcular m??dia com decimais
+    TU-003: Fun????o de Verifica????o de Aprova????o
+      ??? deve retornar Aprovado para m??dia 7
+      ??? deve retornar Aprovado para m??dia maior que 7
+      ??? deve retornar Reprovado para m??dia menor que 7 (1 ms)
+      ??? deve retornar Reprovado para m??dia 0
+      ??? deve retornar Aprovado para m??dia 10
+    TU-004: Fun????o de Valida????o de Nome
+      ??? deve aceitar nome com 3 caracteres (1 ms)
+      ??? deve aceitar nome com mais de 3 caracteres
+      ??? deve rejeitar nome com menos de 3 caracteres
+      ??? deve rejeitar nome vazio
+      ??? deve rejeitar nome com apenas espa??os
+      ??? deve rejeitar se n??o for string
+      ??? deve aceitar nome com caracteres especiais
+    TU-005: Fun????o de C??lculo de M??dia Geral
+      ??? deve calcular a m??dia geral de m??ltiplos alunos
+      ??? deve calcular m??dia geral com notas iguais
+      ??? deve calcular m??dia com um ??nico aluno
+      ??? deve calcular m??dia com muitos alunos
+    TU-006: Casos Extremos e Valida????es
+      ??? deve lidar com n??meros muito grandes
+      ??? deve validar nome com acentos e caracteres especiais
+      ??? deve rejeitar null como nome
+      ??? deve rejeitar undefined como nome
+    TU-007: Testes de Performance
+      ??? deve calcular soma em tempo aceit??vel
+      ??? deve validar nomes em tempo aceit??vel
+
+Test Suites: 1 failed, 6 passed, 7 total
+Tests:       2 failed, 124 passed, 126 total
+Snapshots:   0 total
+Time:        2.963 s, estimated 3 s
+Ran all test suites.
